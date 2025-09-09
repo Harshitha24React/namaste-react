@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "Namate React",
   "scripts": {
+    "start":"parcel indexOne.html",
+    "build":"parcel build indexOne.html",
     "test": "jest"
   },
   "repository": {
